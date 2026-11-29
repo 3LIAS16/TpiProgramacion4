@@ -3,7 +3,7 @@
 Trabajo Práctico Integrador de **Programación 4** (Tecnicatura Universitaria en Programación a Distancia, UTN).
 Aplicación web de pedidos de comida: backend **FastAPI + SQLModel + PostgreSQL** y frontend **React + TypeScript**.
 
-- **Repositorio:** `<COMPLETAR: URL del repositorio público de GitHub>`
+- **Repositorio:** https://github.com/3LIAS16/TpiProgramacion4
 - **Video de demostración:** `<COMPLETAR: link público>`
 
 ## Requisitos
