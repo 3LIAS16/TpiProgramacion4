@@ -4,7 +4,7 @@ Trabajo Práctico Integrador de **Programación 4** (Tecnicatura Universitaria e
 Aplicación web de pedidos de comida: backend **FastAPI + SQLModel + PostgreSQL** y frontend **React + TypeScript**.
 
 - **Repositorio:** https://github.com/3LIAS16/TpiProgramacion4
-- **Video de demostración:** `<COMPLETAR: link público>`
+- **Video de demostración:** https://drive.google.com/file/d/1pBVHEhO8qV9w4AI1SHWrKW3obEJ4Ay5O/view?usp=sharing`
 
 ## Requisitos
 
